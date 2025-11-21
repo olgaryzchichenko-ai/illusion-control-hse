@@ -1,0 +1,12 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f7fa;
+  color: #111;
+  text-align: center;
+  padding: 40px;
+}
+
+.jspsych-content {
+  max-width: 700px;
+  margin: 0 auto;
+}
